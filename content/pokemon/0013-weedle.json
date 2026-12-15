@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "number": 13,
+  "name": "Weedle",
+  "slug": "weedle",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "family": "weedle",
+  "intro": "In the lower part of the bug page, Weedle is the tiny segmented creature with a sharp horn on its head, a pink projecting nose and another pale point on its tail. Unlike green Caterpie, its body is soft caramel-brown with individually shaded rounded segments, small rosy-pink feet and beady black eyes. Its horn and tail spike should remain cool white, not bright yellow.",
+  "artwork": {
+    "url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/013.png",
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/weedle",
+    "attribution": "Official Pokémon artwork. © Nintendo / Creatures Inc. / GAME FREAK inc. Source: Pokémon.com.",
+    "fallback": "/artwork/weedle.png"
+  },
+  "colourGroups": [
+    {
+      "label": "Warm tan body and head",
+      "pencils": [
+        "175",
+        "172",
+        "184",
+        "183",
+        "186"
+      ]
+    },
+    {
+      "label": "Rosy nose and stubby feet",
+      "pencils": [
+        "050",
+        "024",
+        "017"
+      ]
+    },
+    {
+      "label": "Cool white horn and tail spike",
+      "pencils": [
+        "192",
+        "188",
+        "204"
+      ]
+    },
+    {
+      "label": "Black small eyes",
+      "pencils": [
+        "203"
+      ]
+    }
+  ],
+  "technique": "Use 1–2/5 pressure to start the small rounded Weedle head and each segment. Follow the curvature of each ring, keeping the upper-left highlight warm tan. Build cinnamon-orange midtone, ochre edge shading and a few deep brown gaps. Work carefully around the pointed white horn, oval pink nose and round pink feet, which are distinct from the brown body. Test a tan and cinnamon combination on scrap before saturating any small segment.",
+  "sections": [
+    {
+      "title": "Round brown head and small muzzle",
+      "steps": [
+        {
+          "text": "Lay @175 Tan lightly across the round head, reserving the protruding oval nose, tiny eye dots and tall pale horn. Keep the upper-left of the head as the clearest highlight.",
+          "pencils": [
+            "175"
+          ]
+        },
+        {
+          "text": "Glaze @184 Cinnamon over the middle and right cheek and add a gentle @172 Light Ochre transition across the forehead to make the brown shade golden rather than muddy.",
+          "pencils": [
+            "184",
+            "172"
+          ]
+        },
+        {
+          "text": "Shade the underside of the face and neck seam with @183 Ochre, adding a tiny @186 Burnt Umber accent just beneath the head where the first body segment begins.",
+          "pencils": [
+            "183",
+            "186"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Curving ring-shaped body and tail",
+      "steps": [
+        {
+          "text": "Colour the exposed rounded body segments in a pale @175 Tan base, leaving a small bright strip along the top of each ring and not crossing onto the small pink feet.",
+          "pencils": [
+            "175"
+          ]
+        },
+        {
+          "text": "Build @184 Cinnamon in the middle and lower-right of the round rings, shading each one independently so the body follows its curved caterpillar-like path.",
+          "pencils": [
+            "184"
+          ]
+        },
+        {
+          "text": "Use @183 Ochre at the shadowed edges of the segments and @186 Burnt Umber in narrow grooves between rings, especially where the tail curls behind the torso.",
+          "pencils": [
+            "183",
+            "186"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rosy oval nose and small round feet",
+      "steps": [
+        {
+          "text": "Apply @050 Salmon Pink across the large rounded nose at the front of the head, leaving a little uncoloured spot near the upper-left for a soft glossy highlight.",
+          "pencils": [
+            "050"
+          ]
+        },
+        {
+          "text": "Add @024 Light Rosy Pink over the shaded middle of the nose and darken its lower-right edge with @017 Rosy Pink to give the projecting oval a round shape.",
+          "pencils": [
+            "024",
+            "017"
+          ]
+        },
+        {
+          "text": "Use @050 Salmon Pink on the little round feet running down the underside of Weedle, with @017 at the roots where each foot attaches to a tan body segment.",
+          "pencils": [
+            "050",
+            "017"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "White head horn, tail barb and tiny eyes",
+      "steps": [
+        {
+          "text": "Leave the tall point on the head and the smaller tail spike as white paper. Gently shade their lower-right roots with @192 Light Grey, using only the palest possible pressure.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Layer a whisper of @188 Mist Grey along the shaded side of each pale spike and preserve a clear white tip, rather than shading the spikes yellow or the same colour as the tan body.",
+          "pencils": [
+            "188"
+          ]
+        },
+        {
+          "text": "Fill the small round eyes with a sharp @203 Black point, keeping tiny paper highlights if the outlines allow. Use @204 White only as an optional late brightening touch at the horn base.",
+          "pencils": [
+            "203",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Finishing the small segmented form",
+      "steps": [
+        {
+          "text": "Deepen @186 Burnt Umber only inside the narrow folds between the lower segments and where the head overlaps the first ring. Preserve warm tan across broad surfaces.",
+          "pencils": [
+            "186"
+          ]
+        },
+        {
+          "text": "Reblend the round tummy and back areas with @175 Tan and @172 Light Ochre, keeping each small body section a little lighter at its top and avoiding an all-over brown outline.",
+          "pencils": [
+            "175",
+            "172"
+          ]
+        },
+        {
+          "text": "Refresh the pink nose and feet softly with @050 Salmon Pink, leaving the pale spikes pristine. If necessary use a tiny @204 White touch on the horn highlight rather than burnishing every segment.",
+          "pencils": [
+            "050",
+            "204"
+          ]
+        }
+      ]
+    }
+  ],
+  "details": [
+    {
+      "feature": "Large pink projecting nose",
+      "instructions": "Base with @050 Salmon Pink, brighten upper left with @024 Light Rosy Pink and deepen its underside with @017 Rosy Pink.",
+      "pencils": [
+        "050",
+        "024",
+        "017"
+      ]
+    },
+    {
+      "feature": "White head horn and tail tip",
+      "instructions": "Keep both spikes mainly white and gently shade their roots with @192 Light Grey or @188 Mist Grey.",
+      "pencils": [
+        "192",
+        "188"
+      ]
+    },
+    {
+      "feature": "Ring-shaped segments",
+      "instructions": "Use @175 Tan as base, @184 Cinnamon as the warm centre and @186 Burnt Umber in the narrow recessed joins.",
+      "pencils": [
+        "175",
+        "184",
+        "186"
+      ]
+    },
+    {
+      "feature": "Tiny glossy eyes",
+      "instructions": "Use a sharp @203 Black dot, leaving microscopic reflections as bare paper.",
+      "pencils": [
+        "203"
+      ]
+    }
+  ],
+  "finishing": {
+    "shadows": [
+      "Place @183 Ochre beneath the projecting nose and along the right cheek.",
+      "Use @186 Burnt Umber in the deepest body segment overlaps only.",
+      "Deepen the feet with @017 Rosy Pink at their roots while leaving their outer tips pale @050."
+    ],
+    "blending": "Blend the warm body with @175 Tan or @172 Light Ochre and pink parts with @050 Salmon Pink. Keep the white spikes as paper rather than applying yellow.",
+    "white": "Use @204 White only late on a very small horn or nose highlight. Prefer @175 for tan body transitions and @050 for the pink nose; strong white burnishing would reduce layering flexibility."
+  },
+  "colouringOrder": [
+    "Identify the tiny horned Weedle rather than Caterpie",
+    "Warm tan head and rounded body",
+    "Cinnamon ring shadows and tail curl",
+    "Pink oval nose and round pink feet",
+    "White head horn and tail barb",
+    "Small black eyes",
+    "Final warm blending and contact shadows"
+  ],
+  "completedArtwork": []
+}
