@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "number": 12,
+  "name": "Butterfree",
+  "slug": "butterfree",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "family": "caterpie",
+  "intro": "The user's two photographs show a very large Butterfree with four beautifully compartmented wings, plus another near the lower edge. Leave Butterfree's wings almost entirely white. Shadow only near their roots, mark black outer tips and the specifically printed enclosed upper-wing bands, and use soft lavender-purple for the small round head and torso. The enormous red eyes, aqua nose and tiny blue-green hands and feet are tiny but important colour accents.",
+  "artwork": {
+    "url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/012.png",
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/butterfree",
+    "attribution": "Official Pokémon artwork. © Nintendo / Creatures Inc. / GAME FREAK inc. Source: Pokémon.com.",
+    "fallback": "/artwork/butterfree.png"
+  },
+  "colourGroups": [
+    {
+      "label": "Four nearly-white wings",
+      "pencils": [
+        "204",
+        "192",
+        "188",
+        "081"
+      ]
+    },
+    {
+      "label": "Black wing edges and antennae",
+      "pencils": [
+        "193",
+        "200",
+        "203"
+      ]
+    },
+    {
+      "label": "Lavender head and compact torso",
+      "pencils": [
+        "143",
+        "145",
+        "079",
+        "074",
+        "083"
+      ]
+    },
+    {
+      "label": "Large red eyes",
+      "pencils": [
+        "050",
+        "019",
+        "011"
+      ]
+    },
+    {
+      "label": "Tiny aqua nose, hands and feet",
+      "pencils": [
+        "113",
+        "111",
+        "075"
+      ]
+    }
+  ],
+  "technique": "Butterfree is primarily a white-winged Pokémon. Avoid coating the wings with a heavy blue or grey base. Reserve broad white paper in each major wing panel, feather pale grey from its root and darken only narrow printed perimeter bands and enclosed tips. Use tiny circles at low pressure (1–2/5) for the purple head and body, and a sharp pencil for the large oval eyes, antennae and little feet.",
+  "sections": [
+    {
+      "title": "Upper wings and narrow dark bands",
+      "steps": [
+        {
+          "text": "Leave most of each large upper wing pure white paper. With @192 Light Grey, feather a short shadow outward from the wing root and lower edge, stopping well before the centre of each wide wing panel.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Add only a whisper of @081 Light Blue and @188 Mist Grey to the shaded wedge near the thorax and the underside of the wing folds. The rest of each wing should stay significantly whiter than the body.",
+          "pencils": [
+            "081",
+            "188"
+          ]
+        },
+        {
+          "text": "Fill the slim outer wing border and the clearly enclosed curved tip marking in @200 Dark Grey and @203 Black. Follow the printed divisions precisely, keeping the interior veins narrow and the broad white panels clean.",
+          "pencils": [
+            "200",
+            "203"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lower wings and rounded fan segments",
+      "steps": [
+        {
+          "text": "Keep each of the two smaller lower wings separate from the larger upper pair. Base the inner lower-wing roots with a little @192 Light Grey, fading rapidly towards open white paper.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Place @188 Mist Grey along some underside-facing segment divisions and a very light @081 Light Blue at the innermost fold, but do not colour entire lower wing segments medium blue.",
+          "pencils": [
+            "188",
+            "081"
+          ]
+        },
+        {
+          "text": "Use @200 Dark Grey and @203 Black only on the thin, printed dark perimeter. Blend adjacent grey with @192 and retain a bright white strip separating the lower-wing panels from their dark border.",
+          "pencils": [
+            "200",
+            "203",
+            "192"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lavender face, head and rounded abdomen",
+      "steps": [
+        {
+          "text": "Colour the small forehead, cheeks and oval central body lightly with @143 Light Wisteria, avoiding the huge eye ovals, little aqua nose, hands and the legs that hang below the body.",
+          "pencils": [
+            "143"
+          ]
+        },
+        {
+          "text": "Layer @145 Wisteria over the lower face and tummy, then @079 Bluish Purple around the right edge, at the neck join and under the lower abdomen. Keep the upper-left forehead lighter.",
+          "pencils": [
+            "145",
+            "079"
+          ]
+        },
+        {
+          "text": "Add @074 Purplish Blue along the underside and a pinpoint @083 Dark Purple inside tightly overlapping arm roots. Blend the round forms with @143 instead of covering the entire body in dark purple.",
+          "pencils": [
+            "074",
+            "083",
+            "143"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Big red eyes and aqua nose",
+      "steps": [
+        {
+          "text": "Apply @050 Salmon Pink softly at the upper-left of both large oval eye shapes, leaving their bright pinpoint reflections blank. Keep the eye surface warm pink before adding the stronger reds.",
+          "pencils": [
+            "050"
+          ]
+        },
+        {
+          "text": "Glaze @019 Scarlet over the eyes and deepen the lower-right edges with @011 Carmine Red. Fade the red into the pale @050 upper-left area so both eyes have rounded glossy highlights.",
+          "pencils": [
+            "019",
+            "011",
+            "050"
+          ]
+        },
+        {
+          "text": "Colour the central small nose @113 Aqua Green and use @111 Teal just beneath it. A tiny @075 Peacock Blue accent at the nose base gives depth without spreading blue across the purple face.",
+          "pencils": [
+            "113",
+            "111",
+            "075"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Antennae, hands and dangling blue feet",
+      "steps": [
+        {
+          "text": "Trace the slender antenna stalks with @200 Dark Grey and darken their small swollen tips using @203 Black. Keep the shafts thin and preserve the delicate antenna shapes.",
+          "pencils": [
+            "200",
+            "203"
+          ]
+        },
+        {
+          "text": "Fill the two tiny curved hands beside the body with @113 Aqua Green and add @111 Teal under their inner edges. Leave their topmost curves brighter than the shadowed palm folds.",
+          "pencils": [
+            "113",
+            "111"
+          ]
+        },
+        {
+          "text": "Shade the dangling feet with @113 Aqua Green, building @075 Peacock Blue near their ends and where they disappear behind the torso. Reblend their lit upper portions with @113 and keep the toes separate.",
+          "pencils": [
+            "113",
+            "075"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Final white-wing contrast and blended details",
+      "steps": [
+        {
+          "text": "Check that the large wings remain almost white. If additional depth is needed, layer just a little @192 Light Grey near each root, avoiding the open middle of every panel.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Clean up the dark outer tip markings using @203 Black only in areas fully enclosed by the printed outline. Never extend solid black across the rest of the wing veins or background leaf shapes.",
+          "pencils": [
+            "203"
+          ]
+        },
+        {
+          "text": "Blend the purple body lightly with @143, the aqua feet with @113 and the eye red with @050. Use @204 White only for the smallest late catchlight, not to burnish the whole wing surface.",
+          "pencils": [
+            "143",
+            "113",
+            "050",
+            "204"
+          ]
+        }
+      ]
+    }
+  ],
+  "details": [
+    {
+      "feature": "Enclosed wing tip bands",
+      "instructions": "Use @200 Dark Grey then @203 Black only in enclosed outer bands, leaving broad white panels and pale @192 shadows.",
+      "pencils": [
+        "200",
+        "203",
+        "192"
+      ]
+    },
+    {
+      "feature": "Oversized coral-red eyes",
+      "instructions": "Blend @050 Salmon Pink into @019 Scarlet, with @011 Carmine Red at their lower edge and paper-white reflections.",
+      "pencils": [
+        "050",
+        "019",
+        "011"
+      ]
+    },
+    {
+      "feature": "Aqua nose and blue-green feet",
+      "instructions": "Use @113 Aqua Green, @111 Teal for shadow and @075 Peacock Blue only in tiny deep sections.",
+      "pencils": [
+        "113",
+        "111",
+        "075"
+      ]
+    },
+    {
+      "feature": "Thin black antennae",
+      "instructions": "The stalks are @200 Dark Grey with @203 Black tips, thin enough not to dominate the head.",
+      "pencils": [
+        "200",
+        "203"
+      ]
+    }
+  ],
+  "finishing": {
+    "shadows": [
+      "Use @192 and @188 only at wing roots and underneath their lower folds.",
+      "Darken @079 at the rounded body's underside and a narrow @083 between overlapping limbs.",
+      "Deepen @011 on the lower part of the eye ovals, and @075 on the little hanging feet."
+    ],
+    "blending": "Leave most wings bare paper, soften shadows with @192. Blend purple skin with @143 Light Wisteria, eyes with @050 Salmon Pink and aqua feet with @113 Aqua Green.",
+    "white": "White @204 is optional at the very end; on the broad wings it is unnecessary because bare paper is whiter and cleaner. Avoid white burnishing over red eyes or lavender body unless deliberately softening a tiny highlight."
+  },
+  "colouringOrder": [
+    "Identify large Butterfree wing compartments and reserve white",
+    "Very faint grey wing-root shadows",
+    "Lavender head and body",
+    "Glossy red eyes",
+    "Aqua nose, curled hands and dangling feet",
+    "Black antennae and clearly outlined wing-tip markings",
+    "Final cool grey folds and colour-matched blending"
+  ],
+  "completedArtwork": []
+}
