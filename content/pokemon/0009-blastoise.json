@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "number": 9,
+  "name": "Blastoise",
+  "slug": "blastoise",
+  "types": [
+    "Water"
+  ],
+  "family": "squirtle",
+  "intro": "This guide follows the user's exact Squirtle-family colouring page: a front-facing, open-mouthed Blastoise above already-coloured Wartortle and Squirtle. Use a deeper slightly muted blue for the large head and heavy arms, pale cream for the two broad front-shell bands, rich brown only on the actual back-shell slivers, and graded neutral grey for the two elevated water cannons. In the mouth, the big central curved shape is a pink tongue; the surrounding recess is burgundy and maroon. Keep the sharp teeth and prominent claws ivory-white. Leave Wartortle, Squirtle and the background waves untouched.",
+  "artwork": {
+    "url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/009.png",
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/blastoise",
+    "attribution": "Official Pokémon artwork. © Nintendo / Creatures Inc. / GAME FREAK inc. Source: Pokémon.com.",
+    "fallback": "/artwork/blastoise.png"
+  },
+  "colourGroups": [
+    {
+      "label": "Blue skin: forehead, muzzle, neck, arms and legs",
+      "pencils": [
+        "081",
+        "066",
+        "082",
+        "061",
+        "064"
+      ]
+    },
+    {
+      "label": "Two broad warm-cream chest and belly bands",
+      "pencils": [
+        "053",
+        "048",
+        "172",
+        "175"
+      ]
+    },
+    {
+      "label": "Brown back-shell slivers and layered rim",
+      "pencils": [
+        "176",
+        "171",
+        "182",
+        "199",
+        "053",
+        "175"
+      ]
+    },
+    {
+      "label": "Two steel-grey water cannons and their openings",
+      "pencils": [
+        "192",
+        "179",
+        "187",
+        "193",
+        "200",
+        "203",
+        "204"
+      ]
+    },
+    {
+      "label": "Eyes and dark mouth interior",
+      "pencils": [
+        "180",
+        "015",
+        "018",
+        "203",
+        "204"
+      ]
+    },
+    {
+      "label": "Large pink tongue",
+      "pencils": [
+        "050",
+        "017",
+        "015"
+      ]
+    },
+    {
+      "label": "White fangs, hand claws and highlights",
+      "pencils": [
+        "192",
+        "204"
+      ]
+    }
+  ],
+  "technique": "Assume light comes from the upper left, matching the finished Squirtle and Wartortle beside Blastoise. Use pressure 1–2/5 for the first colour pass, 2–3/5 for form shadows and only 4/5 for small dark contacts. Blastoise is darker and heavier than the other two, but keep bright areas on the muzzle, outside of the fists and the middle of the front-shell bands. Use small circular strokes on the skin, curved strokes on the shell plates and lengthwise strokes along the cannon barrels. Test on spare paper: the exact colours in Kalour digital swatches approximate, not replace, actual laid-down pigment. Use lighter colours to blend and save @204 White for very late highlights. Do not colour any of the surrounding water-wave lines.",
+  "sections": [
+    {
+      "title": "1. Head, brow ridges, snout and blue neck",
+      "steps": [
+        {
+          "text": "Lay @081 lightly over both angular brow ridges, the forehead, small triangular blue ear-flaps, broad snout, cheeks and side of the neck. Leave the eye whites, tiny pointed teeth and the entire mouth shape blank. Reserve a brighter patch across the upper-left forehead and top of the muzzle.",
+          "pencils": [
+            "081"
+          ]
+        },
+        {
+          "text": "Glaze @066 over the sides of the forehead and muzzle for a more vivid medium-blue skin tone than Wartortle's soft lavender-blue. Keep the colour thinnest across the top of the nose and the upper-left brow. Blend with a second very light pass of @081.",
+          "pencils": [
+            "066",
+            "081"
+          ]
+        },
+        {
+          "text": "Shade beneath the heavy eyebrows, under the muzzle and on the lower side of the cheek with @082. Add @061 along the right neck curve and in the deep crease where the head overlaps the shoulder; keep the shadow narrower than a pencil width at the ends.",
+          "pencils": [
+            "082",
+            "061"
+          ]
+        },
+        {
+          "text": "Use only a little @064 in the darkest underside of the jaw and where the face disappears into the body. Fade into @082, then @081, without making the whole face a flat dark blue. Keep the expressive brow line sharply defined and the mouth colours completely separate.",
+          "pencils": [
+            "064",
+            "082",
+            "081"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2. Huge shoulders, segmented arms and giant right fist",
+      "steps": [
+        {
+          "text": "Start with @081 on the upper shoulder bulges and both arms. The enormous fist on the right of the photograph has several rounded segments: fill each as blue skin but leave the pointed projecting claws as untouched paper. Keep the top-left of each rounded segment paler.",
+          "pencils": [
+            "081"
+          ]
+        },
+        {
+          "text": "Sweep @066 over the exposed upper arms and curved knuckles, working lengthwise along each segment rather than straight across it. Give the raised right fist a stronger blue midtone than the smaller far left hand so it appears close to the viewer.",
+          "pencils": [
+            "066"
+          ]
+        },
+        {
+          "text": "Place @082 along the underside of each arm cylinder, at the circular joints, between the rounded right knuckle segments and below the left palm. Feather each shadow about 2–5 mm inward, adjusting to the available width, to make the fists look powerful and rounded.",
+          "pencils": [
+            "082"
+          ]
+        },
+        {
+          "text": "Use @061 in the lower-right portions of the arms and @064 in tiny contact shadows where the knuckles overlap, the fist meets the wrist, and the arms attach to the shoulders. Smooth broad colour with @081. Do not dark-outline the white claws with solid blue.",
+          "pencils": [
+            "061",
+            "064",
+            "081"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3. Two large front-shell/chest bands",
+      "steps": [
+        {
+          "text": "Identify the large curved chest panel immediately below the mouth and the second broad belly panel below it, partly hidden by Wartortle and Squirtle. These two sections are the cream front shell, not blue skin. Base them with barely-there @053, leaving the middle and upper-left of each panel brightest.",
+          "pencils": [
+            "053"
+          ]
+        },
+        {
+          "text": "Apply @048 softly near the lower edge of each broad panel and towards its side walls, keeping the centre cream rather than yellow. Follow the long horizontal curvature of the bands with feather-light overlapping strokes to suggest their rounded surface.",
+          "pencils": [
+            "048"
+          ]
+        },
+        {
+          "text": "Add a narrow @172 Light Ochre shadow along the lower curved border of the upper panel and immediately above the lower panel's bottom seam. Shade only the interior cream side of the printed line, not the black line or the entire 1–2-cm-wide band.",
+          "pencils": [
+            "172"
+          ]
+        },
+        {
+          "text": "For the small darkest corners under an arm or where the belly turns behind another Pokémon, lightly glaze @175 Tan over @172, then blend inward with @053. Avoid heavy outlining of every edge: Blastoise's chest should remain broad, pale and brighter than its brown back shell.",
+          "pencils": [
+            "175",
+            "172",
+            "053"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4. Brown back shell, rim and shoulder attachments",
+      "steps": [
+        {
+          "text": "On this front-view picture only thin sections of the brown back shell appear behind the left and right shoulders, near the mounts of the water cannons and at the side edges of the chest. Apply @176 Light Reddish Brown to those clearly enclosed back-shell sections only. Leave the large belly bands cream.",
+          "pencils": [
+            "176"
+          ]
+        },
+        {
+          "text": "Build @171 Brown alongside each curved shell seam and where the brown patches retreat behind the blue shoulders. Use @182 Coffee in narrow overlap shadows behind the cannon bases. Keep the exposed rounded portions warmer and lighter than the junctions.",
+          "pencils": [
+            "171",
+            "182"
+          ]
+        },
+        {
+          "text": "At the most deeply tucked shell seams use a tiny touch of @199 Walnut Brown, stopping before it turns into a thick outline. Do not fill the zig-zag support shapes around the cannons as if they were all brown shell: identify the actual pipe and mounting hardware separately.",
+          "pencils": [
+            "199"
+          ]
+        },
+        {
+          "text": "Where the raised rim of the shell is separately outlined, base that narrow lip with @053 Pale Yellow and shade its lower/inner edge using @175 Tan. Reblend the brown shell with @176 so the rim remains visually distinct. If a line is ambiguous, preserve it rather than extending brown into the waves.",
+          "pencils": [
+            "053",
+            "175",
+            "176"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5. Both shoulder-mounted water cannons",
+      "steps": [
+        {
+          "text": "Find the left cannon behind Blastoise's raised left hand and the larger upward-angled right cannon above the right shoulder. Leave the surrounding background waves blank. Apply @192 Light Grey to each barrel, keeping a narrow clean highlight along the top-left side of each cylinder.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Layer @179 Silver Grey along the lower-right side of each tubular barrel. Put @187 Slate Grey near the rear edge and where the pipe meets the angular mounting brackets, gradually tapering towards the pale central band of the metal cylinder.",
+          "pencils": [
+            "179",
+            "187"
+          ]
+        },
+        {
+          "text": "In each oval muzzle, shade the narrow inner metal ring with @193 Lead Grey, leaving a slim @192 Light Grey highlight along the upper-left of the rim. Colour the deep central circular hole @200 Dark Grey, darkening the very deepest back edge carefully with @203 Black. Keep the inner ring readable against the black centre.",
+          "pencils": [
+            "193",
+            "192",
+            "200",
+            "203"
+          ]
+        },
+        {
+          "text": "Use @187 and @193 sparingly on the short angled cannon support tubes behind the head, with @200 only in tight joint recesses. Finish with an optional thin @204 White highlight along the lit outer barrel. Avoid colouring the entire barrel black: it should read as rounded silver-grey metal.",
+          "pencils": [
+            "187",
+            "193",
+            "200",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6. Eyes and pupils",
+      "steps": [
+        {
+          "text": "The visible eye is narrow beneath the heavy brow. Leave the outer white triangular area uncoloured and apply @180 Brownish Red only to the enclosed iris, using very light pressure at its lower edge. Work around the tiny printed reflection.",
+          "pencils": [
+            "180"
+          ]
+        },
+        {
+          "text": "Add a narrow @015 Burgundy crescent along the top of the iris where it sits beneath the brow. Keep the pupil @203 Black, preserving the small catchlight as untouched paper so the expression stays lively and focused.",
+          "pencils": [
+            "015",
+            "203"
+          ]
+        },
+        {
+          "text": "Reinforce the dark corner at the lid with @203 only if the print leaves a separate tiny dark section. If the eye looks overworked, stop rather than saturating the white. Use @204 White only as a last touch; it cannot reliably restore a highlight covered with a dark pencil.",
+          "pencils": [
+            "203",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7. Huge open mouth and pink curved tongue",
+      "steps": [
+        {
+          "text": "Leave every pointed upper and lower tooth white. First trace out the regions visually: the large central curved enclosed shape is the tongue/front mouth surface, while the crescent-shaped outer recess around the right and lower sides is the dark mouth cavity. Use a pale @050 Salmon Pink base only on the broad inner tongue.",
+          "pencils": [
+            "050"
+          ]
+        },
+        {
+          "text": "Shade the sides of the tongue and its lower edge with @017 Rosy Pink, allowing a pale centre and upper-left highlight to show. Use small curved strokes following the tongue's rounded outline; blend the boundary again with @050 rather than pressing white across pink.",
+          "pencils": [
+            "017",
+            "050"
+          ]
+        },
+        {
+          "text": "Base the large curved mouth cavity surrounding the tongue with @015 Burgundy, keeping it distinct from the blue outer lips and the pink central tongue. Deepen @018 Maroon into the far right corner, under the upper teeth and along the lowest back fold where the tongue overlaps the cavity.",
+          "pencils": [
+            "015",
+            "018"
+          ]
+        },
+        {
+          "text": "Use @018 very sparingly at the deepest left mouth corner and between the pointed teeth. Do not fill or outline the white fangs and do not spread burgundy onto the blue chin. Leave the tongue several shades lighter than the enclosing cavity.",
+          "pencils": [
+            "018"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "8. White teeth, claws, visible lower legs and final forms",
+      "steps": [
+        {
+          "text": "The large white pointed claws on the raised left hand and huge right fist, plus the tiny teeth around the open mouth, should stay as exposed white paper. If needed, draw an almost invisible @192 Light Grey shadow along the root of each tooth or claw, leaving the sharp tips white.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Colour the exposed lower leg sections and blue foot areas beneath the chest with @081, even though some are partly covered by Wartortle and Squirtle. Add @066 on the outward-facing surfaces and @082 where the legs disappear behind the other Pokémon.",
+          "pencils": [
+            "081",
+            "066",
+            "082"
+          ]
+        },
+        {
+          "text": "Use @064 only in the tightest overlap beneath the belly and at the foot/leg creases. If the exact edge belongs to Wartortle or Squirtle in the foreground, leave their existing finished colours alone. Keep all claws bright and distinct from Blastoise's deeper blue skin.",
+          "pencils": [
+            "064"
+          ]
+        },
+        {
+          "text": "After every adjacent colour is finished, add a very small @204 White touch to a claw edge or muzzle highlight if desired. Prefer @081 and @192 for broader blending: white applied too early fills the paper tooth and makes later colour layers difficult.",
+          "pencils": [
+            "204",
+            "081",
+            "192"
+          ]
+        }
+      ]
+    }
+  ],
+  "details": [
+    {
+      "feature": "Left and right water-cannon openings",
+      "pencils": [
+        "192",
+        "193",
+        "200",
+        "203"
+      ],
+      "instructions": "Metal barrel @192, rim @193 with a small upper-left highlight, central opening @200, deepest interior @203. Repeat the same light direction on both muzzles; keep the metal separate from background waves."
+    },
+    {
+      "feature": "Heavy brows and eye",
+      "pencils": [
+        "180",
+        "015",
+        "203",
+        "204"
+      ],
+      "instructions": "The iris is @180 Brownish Red with @015 Burgundy at the top; the pupil is @203 Black and the tiny white reflection is reserved as paper. Do not fill the sclera dark."
+    },
+    {
+      "feature": "Wide-open mouth versus tongue",
+      "pencils": [
+        "050",
+        "017",
+        "015",
+        "018"
+      ],
+      "instructions": "The central inner rounded shape is @050 Salmon Pink shaded with @017. The surrounding curved recess is @015 Burgundy with @018 Maroon deepest at the back and bottom. Preserve the blue outer lip and small white teeth."
+    },
+    {
+      "feature": "Cream front shell versus brown back shell",
+      "pencils": [
+        "053",
+        "048",
+        "172",
+        "176",
+        "171"
+      ],
+      "instructions": "The two large horizontal torso panels are pale cream (@053 and @048), with @172 at their lower edges. Brown belongs only on visible outer back-shell sections behind shoulders, using @176 and @171."
+    },
+    {
+      "feature": "Cannons and angular support tubes",
+      "pencils": [
+        "179",
+        "187",
+        "193",
+        "200"
+      ],
+      "instructions": "Use directional greys rather than shiny gold or brown. Keep lighter greys on top of the tube and progressively darker grey underneath and around the pivot joints. Differentiate pipework from the wavy background."
+    },
+    {
+      "feature": "Hand claws and teeth",
+      "pencils": [
+        "192",
+        "204"
+      ],
+      "instructions": "Leave large claw tips and all mouth teeth mostly paper-white. Put a fine @192 shadow only at their base and consider @204 White for optional late softening."
+    }
+  ],
+  "finishing": {
+    "shadows": [
+      "Put @064 in short controlled accents beneath the jaw, between the right knuckle segments and at shoulder-body joins; retain soft @081 highlights on the huge upper-left-facing skin surfaces.",
+      "Use @172 and small touches of @175 at the lower and right edges of the two front-shell bands. Keep their centres lightly creamy so they stand apart from Wartortle and Squirtle in front.",
+      "Use @182 and @199 at recessed back-shell contacts, @193 and @200 at cannon rims and mounts, and @018 just where the pink tongue overlaps the deep mouth cavity."
+    ],
+    "blending": "Blend the blue skin with @081 over @066 and @082, rather than washing the body out with white. Blend the cream chest with @053, the warm brown back shell with @176, the steel-grey cannon barrels with @192 or @179, and the tongue with @050. Keep the light source at upper left throughout. Only shade within Blastoise's actual outlines; the already-coloured Wartortle, Squirtle and surrounding wave background remain unchanged.",
+    "white": "Use @204 White cautiously only after the surrounding layers are established, such as on tooth tips, claw edges, cannon glints or the tiniest highlights on the muzzle. White burnishing over blue can make Blastoise chalky, and heavy early pressure fills the tooth of the paper. For smooth blue blends, use @081; for grey metal, @192; for a creamy belly, @053; for the tongue, @050. Reserve eye catchlights as uncoloured paper."
+  },
+  "colouringOrder": [
+    "Identify Blastoise's outlines and reserve white teeth, claws and eye catchlights",
+    "Colour and shade the head, brow ridges and blue snout",
+    "Work across the powerful left arm, huge right arm and knuckles",
+    "Fill both cream front-shell bands, shading their lower edges",
+    "Colour the small exposed brown back-shell panels and pale rim",
+    "Shade the two steel-grey water cannons, muzzle openings and mounts",
+    "Complete eye, dark mouth cavity and lighter pink tongue",
+    "Finish the exposed legs, visible feet and white claws",
+    "Add final contact shadows, highlights and gentle colour-matched blending"
+  ],
+  "completedArtwork": []
+}
