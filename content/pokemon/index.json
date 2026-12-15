@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-15",
   "pokemon": [
     {
       "number": 1,
@@ -140,6 +140,23 @@
         "063",
         "053",
         "175"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Blastoise",
+      "slug": "blastoise",
+      "types": [
+        "Water"
+      ],
+      "family": "squirtle",
+      "file": "0009-blastoise.json",
+      "previewPencils": [
+        "081",
+        "066",
+        "082",
+        "053",
+        "192"
       ]
     },
     {
