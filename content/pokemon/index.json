@@ -212,6 +212,24 @@
       ]
     },
     {
+      "number": 13,
+      "name": "Weedle",
+      "slug": "weedle",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "family": "weedle",
+      "file": "0013-weedle.json",
+      "previewPencils": [
+        "175",
+        "184",
+        "050",
+        "017",
+        "192"
+      ]
+    },
+    {
       "number": 25,
       "name": "Pikachu",
       "slug": "pikachu",
