@@ -3,9 +3,11 @@
   "number": 8,
   "name": "Wartortle",
   "slug": "wartortle",
-  "types": ["Water"],
+  "types": [
+    "Water"
+  ],
   "family": "squirtle",
-  "intro": "Wartortle has a cooler, slightly lavender-blue body than Squirtle, with icy blue feather-like ears and a large fluffy curled tail. Contrast those soft, pale shapes with the cream belly, earthy shell and confident reddish-brown eyes. Keep the ears and tail noticeably lighter than the body, and use the darkest blues only where forms overlap.",
+  "intro": "Colour this particular Wartortle drawing with soft blue-violet skin, icy blue feather-like ears and two pale spiralling tail curls, a creamy segmented belly, a warm brown back shell and rust-brown eyes. The smile is closed with tiny white fangs, so do not invent a pink tongue or dark open mouth. Ignore Blastoise, Squirtle and the wavy background for this guide.",
   "artwork": {
     "url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/008.png",
     "sourceUrl": "https://www.pokemon.com/us/pokedex/wartortle",
@@ -13,96 +15,373 @@
     "fallback": "/artwork/wartortle.png"
   },
   "colourGroups": [
-    {"label": "Blue-violet skin", "pencils": ["081", "092", "061", "064", "076"]},
-    {"label": "Pale blue ears & fluffy tail", "pencils": ["088", "068", "063", "066", "061"]},
-    {"label": "Cream belly plates", "pencils": ["053", "048", "044", "172", "190"]},
-    {"label": "Brown back shell", "pencils": ["175", "190", "186", "178"]},
-    {"label": "Pale shell rim", "pencils": ["192", "179", "187"]},
-    {"label": "Eyes", "pencils": ["176", "180", "018", "203"]},
-    {"label": "Mouth & tongue", "pencils": ["050", "017", "015"]},
-    {"label": "Fangs, claws & highlights", "pencils": ["192", "061", "204"]}
+    {
+      "label": "Blue-violet body, head, arms and legs",
+      "pencils": [
+        "081",
+        "092",
+        "068",
+        "082",
+        "061",
+        "075"
+      ]
+    },
+    {
+      "label": "Pale icy-blue ear fins and curled tail",
+      "pencils": [
+        "088",
+        "068",
+        "063",
+        "192",
+        "204"
+      ]
+    },
+    {
+      "label": "Soft cream belly plates",
+      "pencils": [
+        "053",
+        "048",
+        "039",
+        "172"
+      ]
+    },
+    {
+      "label": "Brown back shell and pale shell rim",
+      "pencils": [
+        "176",
+        "175",
+        "171",
+        "182",
+        "192"
+      ]
+    },
+    {
+      "label": "Warm brown-red eyes",
+      "pencils": [
+        "176",
+        "180",
+        "015",
+        "029",
+        "203",
+        "204"
+      ]
+    },
+    {
+      "label": "Closed smile, fangs, claws and highlights",
+      "pencils": [
+        "192",
+        "204",
+        "015",
+        "203"
+      ]
+    }
   ],
-  "technique": "Imagine the light coming from the upper left. Use pressure 1–2 out of 5 for base layers, 2–3 for gradual shadows and at most 4 for tiny contact accents. On spare paper, test @092 over @081 for muted periwinkle skin and @063 over @088 for the much paler ears and tail. Keep the tooth of the paper open until the last blend; turn the page to follow the tail curls comfortably.",
+  "technique": "Work from the upper-left light source with gentle pressure: 1–2/5 for base layers, 2–3/5 for mid-shadows and up to 4/5 only for tiny contact shadows. Test @092 lightly over @081 to add Wartortle's slightly lavender-blue cast, rather than making it as turquoise as Squirtle. The pale ear fins and the two spiral curls need far less colour than the body. Keep the paper tooth open; use lighter coloured pencils for blending and reserve @204 White until the very end. This guide is tailored to the closed-mouth Wartortle beside Blastoise and Squirtle in the user's printed page; leave those neighbours and the wave background untouched.",
   "sections": [
     {
-      "title": "Blue-violet head, muzzle & cheeks",
+      "title": "1. Blue-violet forehead, cheeks and muzzle",
       "steps": [
-        {"text": "With light pressure, cover the forehead, cheeks and muzzle in @081, leaving a wide pale patch on the upper-left forehead. Avoid the eye whites, tiny fangs and ear shapes. Small overlapping circles prevent grainy stripes across the large head.", "pencils": ["081"]},
-        {"text": "Glaze @092 over the forehead and cheeks, just a little more heavily towards the right. Let some @081 show through the lit crown and above the nose; the goal is a soft lavender-blue rather than the bright cyan used for Squirtle.", "pencils": ["092", "081"]},
-        {"text": "Build @061 beneath the brow ridges, around the outer cheeks and along the lower jaw. Use @064 under the chin and immediately beside the ear bases; feather inward with declining pressure to keep the face rounded.", "pencils": ["061", "064"]},
-        {"text": "Add a very narrow @076 accent at the deepest neck crease, not across the entire muzzle. Blend the transition with @092, then pass @081 lightly across the forehead and cheek highlights. Preserve Wartortle's angled, determined brow.", "pencils": ["076", "092", "081"]}
+        {
+          "text": "Cover the forehead, cheeks, muzzle and short visible neck with a light, even layer of @081. Keep the upper-left forehead and centre of the snout especially pale; carefully avoid the eye whites, the tiny fangs and both pointed ear fins.",
+          "pencils": [
+            "081"
+          ]
+        },
+        {
+          "text": "Glaze @092 over the top of the head and broad cheeks at very light pressure to create the cool periwinkle cast of the official Wartortle reference. Blend back with @081 rather than replacing the base with a much darker blue.",
+          "pencils": [
+            "092",
+            "081"
+          ]
+        },
+        {
+          "text": "Follow the lower jaw and the undersides of the angled eyebrow shapes with @061 Grey Blue. Add a smaller @082 Cerulean Blue accent at the cheek edges and immediately under the chin; fade each edge smoothly into the base.",
+          "pencils": [
+            "061",
+            "082"
+          ]
+        },
+        {
+          "text": "Use only a pin-point of @075 Peacock Blue in the deepest crease beneath the chin, if the existing blues need extra depth. Avoid broad teal patches on Wartortle's face; preserve the light muzzle and sharply outlined confident brows.",
+          "pencils": [
+            "075",
+            "081"
+          ]
+        }
       ]
     },
     {
-      "title": "Sturdy arms, legs & exposed skin",
+      "title": "2. Raised arm, front arm, thighs and feet",
       "steps": [
-        {"text": "Apply @081 lightly to each arm and leg, using curved strokes along the length of the limbs. Leave the upper-facing arm surfaces and the rounded front of each knee pale; reserve the claws as bare paper.", "pencils": ["081"]},
-        {"text": "Layer @092 through the middle of the limbs and @061 along their lower edges. On the farther arm and leg, use a little more @061 so the nearer limbs stand forward without needing extra outlines.", "pencils": ["092", "061"]},
-        {"text": "With a sharp point, place @064 beneath the shoulders, behind the thighs and at the ankles. Add @076 only where an arm overlaps the shell or where the legs meet the belly; taper the shadows quickly away from these contacts.", "pencils": ["064", "076"]},
-        {"text": "Blend along the rounded muscles using @092 at medium-light pressure, then soften the lit shoulders and knees with @081. Leave a bright band along the top of each near limb and a thin border of blue around the white claws.", "pencils": ["092", "081"]}
+        {
+          "text": "Apply @081 with soft curved strokes across the large raised arm on the left, the nearer rounded arm on the right, the two visible legs and both feet. Leave the outer top of the arms and the rounded fronts of the knees lighter, and keep all claws white.",
+          "pencils": [
+            "081"
+          ]
+        },
+        {
+          "text": "Add a whisper of @092 over the middle and lower portions of the limbs for a slightly lavender-blue tone. Use @068 Light Sky Blue softly across the light-facing portions to join the colour transitions without flattening the rounded shapes.",
+          "pencils": [
+            "092",
+            "068"
+          ]
+        },
+        {
+          "text": "Deepen the undersides of the arms and the creases where the legs overlap the belly and shell with @061. Touch @082 into the tightest junction beneath the nearer arm, letting the shadows taper quickly instead of outlining the entire limb.",
+          "pencils": [
+            "061",
+            "082"
+          ]
+        },
+        {
+          "text": "Check the limb shapes from a distance and blend with @081 again if streaks show. Do not extend body blue into the pale claws, shell plates or fluffy tail; those separate surfaces are the contrast that makes Wartortle recognisable.",
+          "pencils": [
+            "081"
+          ]
+        }
       ]
     },
     {
-      "title": "Feather-like icy blue ears",
+      "title": "3. Two feather-like ears",
       "steps": [
-        {"text": "Keep each ear distinct from the darker skin. Use @088 with very light pressure along the length of the feather-like shape, reserving almost-white slivers at the upper tips and the edges that face the light.", "pencils": ["088"]},
-        {"text": "Layer @068 around the broad middle of each ear, following its upward sweep. Glaze @063 beside the central folds and near the attachment to the head, with shorter tapered strokes that suggest the soft feather-like surface.", "pencils": ["068", "063"]},
-        {"text": "Use @066 sparingly at the lowest fold and @061 only where an ear's base disappears behind the head. Work towards the tip with lighter pressure, never drawing a heavy stripe between the lobes.", "pencils": ["066", "061"]},
-        {"text": "Glaze @088 over the transitions and soften the middle-blue areas with @068 if needed. Leave the outer tuft edges and pale tips almost white; a few fine, tapered strokes following their direction are more convincing than colouring the entire ear solid blue.", "pencils": ["088", "068"]}
+        {
+          "text": "On each large pointed ear fin, lightly apply @088 Pale Blue, leaving the very tip and a narrow strip on the outward-facing upper edge nearly white. These ears are distinctly lighter than the round blue head.",
+          "pencils": [
+            "088"
+          ]
+        },
+        {
+          "text": "Follow the inner curved ear lines with @068 Light Sky Blue, using tapered strokes from the base towards the points. Keep the broad upper surfaces almost the pale blue of the paper rather than filling them solidly.",
+          "pencils": [
+            "068"
+          ]
+        },
+        {
+          "text": "Where the ears emerge beside the head and along the deepest inner folds, add very small strokes of @063 Light Cyan Blue. If the base needs a cooler shadow, use @192 Light Grey very lightly in the narrowest overlap only.",
+          "pencils": [
+            "063",
+            "192"
+          ]
+        },
+        {
+          "text": "Smooth only the transitions with @088 and leave the tips bright. An optional tiny touch of @204 White can soften the final highlight after every blue layer is finished; do not white-burnish before shading is complete.",
+          "pencils": [
+            "088",
+            "204"
+          ]
+        }
       ]
     },
     {
-      "title": "Large fluffy curled tail",
+      "title": "4. Two large curled tail spirals",
       "steps": [
-        {"text": "Lay a nearly transparent base of @088 on the full tail. Identify each rounded curl and preserve a crescent of bare paper or very pale blue on its upper-left side, keeping the tail lighter than every limb.", "pencils": ["088"]},
-        {"text": "Sweep @068 around each curl, moving in the direction of the spiral rather than straight across it. Bring @063 into the lower curves and the broad tail base; gradually release pressure as you move towards each highlight.", "pencils": ["068", "063"]},
-        {"text": "With a sharp @066 point, add a narrow shadow just inside the turns of the spirals, underneath overlapping curls and beside the lower tail edge. Soften that shadow with @063; keep the curl lines readable without making them look like dark ropes.", "pencils": ["066", "063"]},
-        {"text": "Place a small @061 contact shadow where the tail emerges from behind the shell and near the rear leg. Blend the broad curls with @088 and @068 using light curved strokes, leaving the tips pale and softly textured rather than glossy like the shell.", "pencils": ["061", "088", "068"]}
+        {
+          "text": "Identify the two spiral shapes behind Wartortle on the right of the picture. Cover both with a very light @088 base, deliberately reserving a pale crescent on the outside of each swirl and leaving the inner printed spiral lines visible.",
+          "pencils": [
+            "088"
+          ]
+        },
+        {
+          "text": "Add @068 along the inside of the curves, following the turning direction of each spiral. Use slightly more colour at the base where the tail disappears behind the shell, but keep both broad rounded ends mostly pale.",
+          "pencils": [
+            "068",
+            "088"
+          ]
+        },
+        {
+          "text": "Place @063 just inside each inner loop and at the lower edge of the overlapping tail sections, then soften with @088. Avoid outlining the entire spiral dark blue: it should feel fluffy, not like a rubber hose.",
+          "pencils": [
+            "063",
+            "088"
+          ]
+        },
+        {
+          "text": "A fine @192 shadow may be added where one curl sits behind the other. Blend the lit outer edges with @088 and reserve @204 White for a tiny final highlight only, so the two curls remain distinct from the darker body.",
+          "pencils": [
+            "192",
+            "088",
+            "204"
+          ]
+        }
       ]
     },
     {
-      "title": "Cream chest & belly plates",
+      "title": "5. Large segmented cream belly",
       "steps": [
-        {"text": "Lay @053 on the plastron with very light pressure, leaving a large bright area across the upper-left chest and the centres of the forward-facing plates. Follow the domed shape instead of treating each plate as a flat tile.", "pencils": ["053"]},
-        {"text": "Build @048 through the middle and @044 towards the right edge and bottom of the belly. Keep the torso warm but understated; the cream must remain much lighter than the blue body and brown back shell.", "pencils": ["048", "044"]},
-        {"text": "Use @172 in thin bands immediately below the arms and at the shadow-facing sides of the raised plates. Glaze a touch of @190 into the deepest bottom edge and seam junctions for a subdued neutral shadow, without covering the printed lines.", "pencils": ["172", "190"]},
-        {"text": "Blend from each plate's bright centre into its shadow with @053 and @048, leaving the light-facing side of the seams subtly brighter. Check the whole chest from a distance: all the plates should share one consistent upper-left light source.", "pencils": ["053", "048"]}
+        {
+          "text": "Fill each visible front shell plate with an extremely light layer of @053 Pale Yellow. Keep the middle of the wide central plates and the upper-left-facing areas nearly cream-white, with no heavy yellow over the entire belly.",
+          "pencils": [
+            "053"
+          ]
+        },
+        {
+          "text": "Use @048 Shallow Yellow for gentle warmth around the middle and lower edges of the plate shapes. Leave a narrow fade before each dividing line so the segments feel softly raised rather than flat tiles.",
+          "pencils": [
+            "048",
+            "053"
+          ]
+        },
+        {
+          "text": "Run @172 Light Ochre lightly beside the bottom edge of the chest, where the belly tucks under each arm and at the shadowed ends of the dividing seams. Apply @039 Apricot Yellow only as a faint optional warm accent where that ochre needs blending.",
+          "pencils": [
+            "172",
+            "039"
+          ]
+        },
+        {
+          "text": "Go over the boundaries with @053 to blend the ochre into the pale centre of each plate. Compare with the already-coloured Squirtle nearby: Wartortle's belly can be softly warmer but must stay a light cream, not a bright yellow-orange.",
+          "pencils": [
+            "053",
+            "172"
+          ]
+        }
       ]
     },
     {
-      "title": "Earthy back shell & pale raised rim",
+      "title": "6. Brown back shell and raised outer rim",
       "steps": [
-        {"text": "Fill the visible back-shell panels with @175, using curved strokes that follow the domed shell. Add a light veil of @190 to mute the warmth into the reference's earthy grey-brown, especially on the portion near the tail.", "pencils": ["175", "190"]},
-        {"text": "Layer @186 on the shadowed edges of the brown plates; add @178 in the narrowest seams and where the shell is occluded by the neck or limbs. Keep these deepest shadows local and allow the tan-brown midtone to remain visible.", "pencils": ["186", "178"]},
-        {"text": "Colour the narrow pale rim separately using @192 with light pressure. Layer @179 on its side-facing surface and @187 where it tucks beneath the arms or meets the tail, preserving a near-white outer highlight on the lit edge.", "pencils": ["192", "179", "187"]},
-        {"text": "Blend the shell centres with @175 and the rim with @192. Recheck the thin border around the shell: it should read as a raised cool, pale lip separating the brown carapace from the blue body and tail, not as another brown panel.", "pencils": ["175", "192"]}
+        {
+          "text": "Find only the narrow back-shell panels visible behind Wartortle's arms, along the sides of its belly and where the tail emerges. Apply @176 Light Reddish Brown lightly to those enclosed brown panels, not to the cream front plates.",
+          "pencils": [
+            "176"
+          ]
+        },
+        {
+          "text": "Build @171 Brown into the shell sides and seams behind the right arm and along the lower body, following the curvature of the shell. Use @182 Coffee very sparingly where the shell disappears beneath a limb or the tail.",
+          "pencils": [
+            "171",
+            "182"
+          ]
+        },
+        {
+          "text": "If a separate raised lip is outlined around the back shell, keep it distinct with a light @175 Tan base. Place just a whisper of @192 Light Grey along its most deeply recessed edge; do not colour the rim as dark as the inner brown panels.",
+          "pencils": [
+            "175",
+            "192"
+          ]
+        },
+        {
+          "text": "Blend the brown surfaces with @176 using small curved strokes and return to @175 along the pale lip. Keep the shell darker and earthier than the cream belly but lighter at its rounded outward-facing edge.",
+          "pencils": [
+            "176",
+            "175"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7. Warm eyes, closed smile, white fangs and claws",
+      "steps": [
+        {
+          "text": "In each narrow eye, leave the surrounding whites and the small reflected catchlight as untouched paper. Start the iris with @176 Light Reddish Brown, layer @180 Brownish Red near the upper eyelid, and keep the centre luminous.",
+          "pencils": [
+            "176",
+            "180"
+          ]
+        },
+        {
+          "text": "Add a tiny @015 Burgundy shadow beneath each angled eyelid and, only if a darker violet tint is needed, a pinpoint of @029 Aubergine near the top. Fill the pupil with @203 Black without covering the saved white catchlight.",
+          "pencils": [
+            "015",
+            "029",
+            "203"
+          ]
+        },
+        {
+          "text": "Your Wartortle has a closed, slightly curved smile rather than a wide-open mouth. Leave the face blue; use @015 only inside a clearly enclosed corner if one exists. Do not add a pink tongue or broad maroon mouth cavity where the page has no separate shape.",
+          "pencils": [
+            "015",
+            "081"
+          ]
+        },
+        {
+          "text": "Keep the two small pointed fangs and the visible finger and toenails mostly uncoloured. Add an extremely thin @192 Light Grey shadow at their roots and, if necessary, a little @204 White at the lit tips after all other colours are complete.",
+          "pencils": [
+            "192",
+            "204"
+          ]
+        }
       ]
     }
   ],
   "details": [
-    {"feature": "Determined brown eyes", "pencils": ["176", "180", "018", "203", "192"], "instructions": "Reserve the tiny white catchlights before layering. Use @176 on the lower iris, @180 through the middle and @018 just beneath the slanted upper eyelid. Add @203 to the pupils and deepest lash lines only; touch @192 into the shadowed corner of the eye white."},
-    {"feature": "Nose & closed smile", "pencils": ["064", "076"], "instructions": "For the reference's closed smile, lightly shade beneath the lip with @064; use a sharp @076 only in the tiny nostril and lip-corner accents. Keep the muzzle above them light and do not invent an open mouth if your line art shows a closed one."},
-    {"feature": "Open mouth (if present in your line art)", "pencils": ["050", "017", "015"], "instructions": "Lay @050 on the tongue, add @017 towards its root and place @015 in the cavity behind it. Keep the tongue and white fangs clearly separate from the dark mouth interior."},
-    {"feature": "Small fangs & three-pointed claws", "pencils": ["192", "061", "204"], "instructions": "Leave the tooth and claw faces as white paper. Apply a whisper of @192 at their bases and a tiny @061 shadow on the surrounding blue skin. Finish with @204 on a lit side if needed, rather than covering the entire claw in grey."}
+    {
+      "feature": "Eye segments",
+      "pencils": [
+        "176",
+        "180",
+        "015",
+        "203"
+      ],
+      "instructions": "Outer eye white stays blank; lower/main iris is @176, top rim @180 with a little @015, pupil @203, and a tiny catchlight remains white. Do not fill the entire eye red."
+    },
+    {
+      "feature": "Feather-like ear fins",
+      "pencils": [
+        "088",
+        "068",
+        "063",
+        "204"
+      ],
+      "instructions": "Both pointed ears are pale icy blue, not the body colour. Start @088, put @068 inside folds, use @063 only at the bases and reserve a narrow white tip. @204 is optional at the end."
+    },
+    {
+      "feature": "Double-spiral tail",
+      "pencils": [
+        "088",
+        "068",
+        "063",
+        "192"
+      ],
+      "instructions": "The two curled shapes to the right of the body are fluffy tail sections. Keep the middle and outer edges @088, shade spirals with @068 and @063, and touch @192 only at overlaps."
+    },
+    {
+      "feature": "Brown shell versus cream belly",
+      "pencils": [
+        "053",
+        "176",
+        "171",
+        "175"
+      ],
+      "instructions": "Use @053 on front segmented plates, @176 and @171 on the outer shell visible behind the arms, and @175 for a separately outlined raised rim. Do not colour all the plates brown."
+    },
+    {
+      "feature": "Closed smile and fangs",
+      "pencils": [
+        "015",
+        "192",
+        "204"
+      ],
+      "instructions": "This drawing has no visible tongue: skip any open-mouth palette. Leave the pointed fangs white, shade their bases slightly with @192 and add @015 only in a genuinely enclosed mouth corner."
+    },
+    {
+      "feature": "Claws and final white highlights",
+      "pencils": [
+        "192",
+        "204"
+      ],
+      "instructions": "Keep most claw surfaces as paper. Add @192 at their roots; optionally touch @204 onto the highlights once the neighbouring body shading is complete. Do not use creamy yellow on teeth or claws."
+    }
   ],
   "finishing": {
     "shadows": [
-      "Strengthen @076 only where limbs overlap, below the jaw and in the deepest neck shadow. Use @064 for the wider neighbouring shadows so the skin retains its blue-violet colour.",
-      "Reinforce @066 just inside the tail curl recesses and @061 at the attachment of the ears and tail. Keep the pale tips and upper curls distinct from the darker body.",
-      "Deepen @172 under the arms and @190 at the lower belly, then @178 in the shell's narrow occluded seams. Check that the rim remains visibly paler and cooler than the shell and belly."
+      "Use @061 beneath the chin, on the underside of both arms and around the leg-belly contacts; place @082 only in small darker creases and avoid turning Wartortle teal.",
+      "Reinforce @063 on the recessed parts of both pale tail spirals and under the pointed ears. Preserve bright outer curls and tips so they clearly stand apart from the blue body.",
+      "Deepen @172 at the lower shell-plate seams, @171 and a tiny @182 where the brown outer shell tucks behind the arms, and @015 at the top of each narrow iris."
     ],
-    "blending": "For the skin, use @092 over the midtones and @081 at the lit edges. Use @088 or @068 to smooth the ears and tail without sacrificing their pale blue tint; blend belly plates with @053, back shell with @175 and rim with @192. Vary the strokes: circular on rounded skin, sweeping along fluffy curls and following the individual shell plates. Stop once the transition is smooth enough; overworking every patch can flatten the form.",
-    "white": "Use @204 sparingly as a final soft highlight on the ears, tail, claws or upper forehead. Firm white burnishing fills the paper tooth and makes further layers harder to apply; it can also mute the saturated blue and warm shell colours. For broad blends prefer the relevant pale coloured pencil listed above, and preserve eye reflections and the brightest tuft tips as bare paper from the start."
+    "blending": "Blend the body with @081 and @092, the pale ears and tail with @088 or @068, the cream chest with @053 and the warm brown shell with @176. Use gentle rounded strokes on the head and legs, longer tapered strokes along ear fins, and curved strokes that follow the tail spirals. Build colour gradually and let bright paper highlights survive.",
+    "white": "@204 White is a finishing pencil, not a universal blender. It may soften the ear tips, tail curl highlights, fangs and claws, but firm early burnishing fills the paper tooth and can make later blue layers patchy. Prefer the lightest colour within each area and leave eye catchlights as blank paper."
   },
   "colouringOrder": [
-    "Reserve eye catchlights, fangs, claws and bright ear and tail tips",
-    "Blue-violet head, face and muzzle",
-    "Arms, legs and exposed blue body",
-    "Pale icy blue ears and fluffy curled tail",
-    "Cream chest and belly plates",
-    "Earthy brown back shell and pale raised rim",
-    "Brown eyes, nose, fangs, claws and mouth details",
-    "Contact shadows, colour blending and selective highlights"
+    "Reserve white eye highlights, both fangs, finger and toenails, and the ear/tail tips",
+    "Head and muzzle using the blue-violet body palette",
+    "Arms, legs and exposed blue skin",
+    "Pale icy-blue pointed ear fins",
+    "Two soft, light-blue curled tail sections",
+    "Cream front shell plates, keeping their centres very light",
+    "Brown back-shell sections and separately outlined pale rim",
+    "Warm rust-brown irises, pupils and tiny closed smile",
+    "Final contact shadows and gentle colour-matched blending"
   ],
   "completedArtwork": []
 }
