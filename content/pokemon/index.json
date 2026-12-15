@@ -194,6 +194,24 @@
       ]
     },
     {
+      "number": 12,
+      "name": "Butterfree",
+      "slug": "butterfree",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "family": "caterpie",
+      "file": "0012-butterfree.json",
+      "previewPencils": [
+        "192",
+        "081",
+        "145",
+        "079",
+        "019"
+      ]
+    },
+    {
       "number": 25,
       "name": "Pikachu",
       "slug": "pikachu",
