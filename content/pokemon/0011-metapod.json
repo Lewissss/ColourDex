@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "number": 11,
+  "name": "Metapod",
+  "slug": "metapod",
+  "types": [
+    "Bug"
+  ],
+  "family": "caterpie",
+  "intro": "Metapod is the distinctive green angular chrysalis from Caterpie's line, with large flat folded plates, a pointed crest, a narrow lower segmented end and a half-lidded eye. On the user's bug Pokémon sheet, distinguish it from the gold-yellow Kakuna: use gently graded pale greens across the big front planes and deeper grass green in the joints. Match the outlines actually printed on the page, rather than inventing limbs or markings.",
+  "artwork": {
+    "url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/011.png",
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/metapod",
+    "attribution": "Official Pokémon artwork. © Nintendo / Creatures Inc. / GAME FREAK inc. Source: Pokémon.com.",
+    "fallback": "/artwork/metapod.png"
+  },
+  "colourGroups": [
+    {
+      "label": "Pale and bright green shell planes",
+      "pencils": [
+        "103",
+        "130",
+        "129",
+        "101"
+      ]
+    },
+    {
+      "label": "Fold edges and dark green shadows",
+      "pencils": [
+        "102",
+        "119",
+        "107",
+        "135"
+      ]
+    },
+    {
+      "label": "Small white eye and black pupil",
+      "pencils": [
+        "192",
+        "203",
+        "204"
+      ]
+    }
+  ],
+  "technique": "Keep a consistent upper-left light source. Build greens using very light 1–2/5 pressure; for the flat geometrical face planes, stroke along each plane rather than using the circular strokes suited to Caterpie. Preserve a brighter ridge on the upper-left, heavier green along the lower right, and white paper in the eye. Test colours on scrap because online swatches only approximate actual pencil marks.",
+  "sections": [
+    {
+      "title": "Broad green shell and pointed crown",
+      "steps": [
+        {
+          "text": "Use @103 Coconut Green lightly as the first layer across the uppermost tip and broad forward-facing chrysalis plates, leaving the eye white and a bright narrow rim on the upper-left shell edge.",
+          "pencils": [
+            "103"
+          ]
+        },
+        {
+          "text": "Glaze @130 Light Green over the middle of the broad shell and a little @129 Bean Green on one side-facing plane. Follow each printed plate edge without bleeding pigment across it.",
+          "pencils": [
+            "130",
+            "129"
+          ]
+        },
+        {
+          "text": "Deepen the lower-right side with @101 Apple Green, blending the transition with @130 so the front of Metapod looks softly lit while the shell's pointed tip stays pale.",
+          "pencils": [
+            "101",
+            "130"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Folded triangular plates and hard edges",
+      "steps": [
+        {
+          "text": "On each small angular panel, place a thin transparent base of @102 Spring Green. Shade each enclosed facet separately to preserve Metapod's distinct armour-plate pattern.",
+          "pencils": [
+            "102"
+          ]
+        },
+        {
+          "text": "Use @119 Grass Green directly inside the lower and side-facing borders of each plate and fade towards the lighter plate centre. Keep grooves narrower than the plates themselves.",
+          "pencils": [
+            "119"
+          ]
+        },
+        {
+          "text": "Touch @107 Dark Yellowish Green in the recess where several shell plates meet, using @135 Forest Green only in the deepest overlapping corners. Reblend broad areas using @130.",
+          "pencils": [
+            "107",
+            "135",
+            "130"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tapering underside and little tail segments",
+      "steps": [
+        {
+          "text": "Follow the small outlined segments narrowing to the cocoon's lower tail with @129 Bean Green as a light base; do not confuse these sections with Caterpie's round belly bands.",
+          "pencils": [
+            "129"
+          ]
+        },
+        {
+          "text": "Glaze @102 Spring Green along the lighter outside curve and @119 Grass Green just beneath each segment's printed division, making the cocoon feel rigid and layered.",
+          "pencils": [
+            "102",
+            "119"
+          ]
+        },
+        {
+          "text": "Deepen narrow intersections with @135 Forest Green only where one tail plate overlaps another. Leave the very tip lighter and soften adjacent greens with @130 Light Green.",
+          "pencils": [
+            "135",
+            "130"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Half-lidded eye and its brow",
+      "steps": [
+        {
+          "text": "Keep the exposed eye white, with just a light dusting of @192 Light Grey along its lower or side-facing edge, so the little sliver of eye reads as white paper.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Colour only the small enclosed pupil with a sharp @203 Black point, reserving a white reflection if the drawing includes one. Avoid filling the eye with dark green.",
+          "pencils": [
+            "203"
+          ]
+        },
+        {
+          "text": "Shade the upper shell brow with @119 Grass Green and a touch of @135 Forest Green at the top-lid crease. A tiny optional @204 White touch can restore the brightest point.",
+          "pencils": [
+            "119",
+            "135",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Finishing the faceted shell",
+      "steps": [
+        {
+          "text": "Compare every main shell facet. Brighten the largest front plate with a delicate @103 Coconut Green blend, leaving the printed dividers clean and distinct.",
+          "pencils": [
+            "103"
+          ]
+        },
+        {
+          "text": "Add @107 Dark Yellowish Green beside the lowest shadow-facing joins and @135 Forest Green only at the tightly tucked overlapping plate corners, never over a broad panel.",
+          "pencils": [
+            "107",
+            "135"
+          ]
+        },
+        {
+          "text": "Unify each plane with feather-light @130 Light Green strokes following the facet direction, preserving differences in brightness between the hard ridges and recessed faces.",
+          "pencils": [
+            "130"
+          ]
+        }
+      ]
+    }
+  ],
+  "details": [
+    {
+      "feature": "Half-lidded eye",
+      "instructions": "Keep the eye area blank except a @192 Light Grey edge and @203 Black pupil, shading the green eyebrow with @119 Grass Green.",
+      "pencils": [
+        "192",
+        "203",
+        "119"
+      ]
+    },
+    {
+      "feature": "Raised sharp ridge",
+      "instructions": "The narrow highlight on the crest is @103 Coconut Green, while the broad face uses @130 Light Green and @101 Apple Green.",
+      "pencils": [
+        "103",
+        "130",
+        "101"
+      ]
+    },
+    {
+      "feature": "Overlapping plate joints",
+      "instructions": "Use @107 Dark Yellowish Green within recesses and only a pinpoint of @135 Forest Green at deepest intersections.",
+      "pencils": [
+        "107",
+        "135"
+      ]
+    }
+  ],
+  "finishing": {
+    "shadows": [
+      "Concentrate @119 Grass Green beneath the lower folded face plate.",
+      "Use @107 Dark Yellowish Green along the angular lower-right facets.",
+      "Reserve @135 Forest Green for tiny joints where two shell plates tuck behind a third."
+    ],
+    "blending": "Blend broad forward faces with @130 Light Green or @103 Coconut Green, and quiet side planes with @129 Bean Green, never blurring the angular boundaries.",
+    "white": "Use @204 White only for the final pinpoint in the eye or tip; firm white burnishing will make further green layers difficult. Prefer @103 or @130 for light green blending."
+  },
+  "colouringOrder": [
+    "Find Metapod's angular outline, separate from yellow Kakuna",
+    "Pale green crest and front panels",
+    "Different green tones for geometric folds",
+    "Tapered lower segments",
+    "Half-lidded white eye and pupil",
+    "Darken recessed shell joints",
+    "Final soft green blending"
+  ],
+  "completedArtwork": []
+}
