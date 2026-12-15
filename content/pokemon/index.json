@@ -177,6 +177,23 @@
       ]
     },
     {
+      "number": 11,
+      "name": "Metapod",
+      "slug": "metapod",
+      "types": [
+        "Bug"
+      ],
+      "family": "caterpie",
+      "file": "0011-metapod.json",
+      "previewPencils": [
+        "103",
+        "130",
+        "129",
+        "119",
+        "135"
+      ]
+    },
+    {
       "number": 25,
       "name": "Pikachu",
       "slug": "pikachu",
