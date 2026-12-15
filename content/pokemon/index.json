@@ -248,6 +248,24 @@
       ]
     },
     {
+      "number": 15,
+      "name": "Beedrill",
+      "slug": "beedrill",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "family": "weedle",
+      "file": "0015-beedrill.json",
+      "previewPencils": [
+        "045",
+        "172",
+        "203",
+        "019",
+        "192"
+      ]
+    },
+    {
       "number": 25,
       "name": "Pikachu",
       "slug": "pikachu",
