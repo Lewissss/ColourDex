@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "number": 15,
+  "name": "Beedrill",
+  "slug": "beedrill",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "family": "weedle",
+  "intro": "The large Beedrill near the upper-right of the photographed bug page has a horned yellow head, red eyes, thin dark limbs, two large conical drill stingers where hands would be, a yellow-and-black striped pointed abdomen and pale translucent wings. Keep each black abdominal stripe confined to its own drawn segment and make the drills silver-white, not yellow. The wings should be much subtler than Butterfree's solid black-edged white wings, with faint blue-grey translucency.",
+  "artwork": {
+    "url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/015.png",
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/beedrill",
+    "attribution": "Official Pokémon artwork. © Nintendo / Creatures Inc. / GAME FREAK inc. Source: Pokémon.com.",
+    "fallback": "/artwork/beedrill.png"
+  },
+  "colourGroups": [
+    {
+      "label": "Warm golden head, thorax and abdomen segments",
+      "pencils": [
+        "053",
+        "048",
+        "045",
+        "042",
+        "043",
+        "172"
+      ]
+    },
+    {
+      "label": "Black belly bands and segment creases",
+      "pencils": [
+        "203",
+        "200"
+      ]
+    },
+    {
+      "label": "Large red eyes and reflections",
+      "pencils": [
+        "050",
+        "019",
+        "011",
+        "204"
+      ]
+    },
+    {
+      "label": "Thin purplish legs, feelers and arm joints",
+      "pencils": [
+        "074",
+        "185",
+        "193"
+      ]
+    },
+    {
+      "label": "Steel-white arm drills and tail stinger",
+      "pencils": [
+        "204",
+        "192",
+        "179",
+        "187",
+        "193"
+      ]
+    },
+    {
+      "label": "Pale translucent wings",
+      "pencils": [
+        "188",
+        "081",
+        "063",
+        "192"
+      ]
+    }
+  ],
+  "technique": "Beedrill has intense contrast between warm yellow and black, but preserve the white/pale grey drills and translucent wings. Mark the abdomen's printed black bands before applying yellow; do not colour across those borders. Use an upper-left light source and base pressure of 1–2/5, then build sharper 3/5 shadows in the yellow shell, darker narrow joint accents and cool blue-grey shading only along wing veins. Keep all pointed weapons inside their existing outlines.",
+  "sections": [
+    {
+      "title": "Horned yellow head and angular brow plates",
+      "steps": [
+        {
+          "text": "Apply @053 Pale Yellow as a light base over the pointed yellow head, cheeks and any little horn-like projections, leaving both eye ovals and narrow antennae or facial seams blank.",
+          "pencils": [
+            "053"
+          ]
+        },
+        {
+          "text": "Layer @045 Canary Yellow across the middle of the face, with @042 Light Orange Yellow towards the lower-right cheek and under the angular forehead ridge. Keep a clean yellow highlight near the upper-left eye edge.",
+          "pencils": [
+            "045",
+            "042"
+          ]
+        },
+        {
+          "text": "Shade the jaw and bases of pointed head plates with @172 Light Ochre and a narrow @043 Bright Orange Yellow accent at the darkest warm edge. Avoid taking orange shading into the red eyes or the nearby thin limbs.",
+          "pencils": [
+            "172",
+            "043"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yellow chest and the striped pointed abdomen",
+      "steps": [
+        {
+          "text": "Locate each separately drawn horizontal abdominal band on the striped tapered rear body. Base only the bands that are meant to be yellow with @053 Pale Yellow, carefully reserving alternating black bands as blank paper.",
+          "pencils": [
+            "053"
+          ]
+        },
+        {
+          "text": "Build @045 Canary Yellow and @042 Light Orange Yellow in the yellow bands, shading their lower-right ends with @172 Light Ochre so the striped abdomen appears round and segmented.",
+          "pencils": [
+            "045",
+            "042",
+            "172"
+          ]
+        },
+        {
+          "text": "Fill the alternate dark bands with @200 Dark Grey followed by @203 Black in the deepest centre, preserving the original printed boundary lines. Add only tiny @043 Bright Orange Yellow shadow accents to yellow bands near the black seams.",
+          "pencils": [
+            "200",
+            "203",
+            "043"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pair of red eyes and slim feelers",
+      "steps": [
+        {
+          "text": "Put a very light @050 Salmon Pink layer into both Beedrill eye ovals and leave a small paper-white reflection near the upper-left of each eye if space allows.",
+          "pencils": [
+            "050"
+          ]
+        },
+        {
+          "text": "Glaze @019 Scarlet across the main eye, adding @011 Carmine Red along the side under the brow and lower edge. Keep the eye surfaces glossy red and separate from the surrounding golden-yellow head.",
+          "pencils": [
+            "019",
+            "011"
+          ]
+        },
+        {
+          "text": "Colour the two thin feelers or antennae with @074 Purplish Blue, shading their roots with @185 Dark Grey Violet and using @193 Lead Grey only at the most recessed connections, rather than a thick black stroke.",
+          "pencils": [
+            "074",
+            "185",
+            "193"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Long dark legs and narrow limb joints",
+      "steps": [
+        {
+          "text": "Base the slender visible arms and legs with @074 Purplish Blue, following their bends carefully and leaving the pointed cone-shaped drill stingers free of purple.",
+          "pencils": [
+            "074"
+          ]
+        },
+        {
+          "text": "Build @185 Dark Grey Violet along the undersides and inside elbow or knee bends to make the insect legs look flexible. Use @193 Lead Grey at the joint hinges behind the two drill arms.",
+          "pencils": [
+            "185",
+            "193"
+          ]
+        },
+        {
+          "text": "Shade the tiny folded sections where the limbs disappear behind the yellow thorax with a little extra @185 Dark Grey Violet. Keep a slim lighter purple strip along the outward-facing limb edges.",
+          "pencils": [
+            "185"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Huge forearm drills and sharp rear stinger",
+      "steps": [
+        {
+          "text": "Colour each large cone-shaped forearm drill lightly with @192 Light Grey, preserving a broad white strip along the upper-left length and leaving the very sharp tips mostly white paper.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Use @179 Silver Grey down the lower-right side of each cone, building @187 Slate Grey near the broad bases where they fasten to the dark arms. Feather the grey towards the white pointed tips.",
+          "pencils": [
+            "179",
+            "187"
+          ]
+        },
+        {
+          "text": "Place a narrow @193 Lead Grey accent just inside the darkest drill mounts and at the base of the pointed rear stinger, leaving the long bright edges white and optionally brightening with @204 White at the end.",
+          "pencils": [
+            "193",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Translucent pale-blue wings and linework",
+      "steps": [
+        {
+          "text": "Leave the largest areas of the wings white paper so they read as transparent. Apply @192 Light Grey only near their attachment to the thorax and beside the printed internal support veins.",
+          "pencils": [
+            "192"
+          ]
+        },
+        {
+          "text": "Use @188 Mist Grey lightly along the lower wing edges and a whisper of @081 Light Blue close to the wing base. Reserve @063 Light Cyan Blue for just a few thin shadows, never the entire wing surface.",
+          "pencils": [
+            "188",
+            "081",
+            "063"
+          ]
+        },
+        {
+          "text": "With a very sharp point, strengthen the wing-root overlaps using @193 Lead Grey where printed. Do not add Butterfree-style solid black wing borders; Beedrill's pale transparent wings should look airy and much lighter.",
+          "pencils": [
+            "193"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Small connections, final shadows and contrast",
+      "steps": [
+        {
+          "text": "Check each curved yellow abdomen band and dark black stripe. Deepen @203 Black only inside the designated dark stripes, then reinforce @172 Light Ochre on the immediately adjacent yellow seam to show the cylindrical body.",
+          "pencils": [
+            "203",
+            "172"
+          ]
+        },
+        {
+          "text": "Darken the lower face and thorax with narrow @172 Light Ochre edges; add @185 Dark Grey Violet where the thin legs tuck under the thorax and @187 Slate Grey where the drill mounts overlap.",
+          "pencils": [
+            "172",
+            "185",
+            "187"
+          ]
+        },
+        {
+          "text": "Reblend the yellow highlights with @053 Pale Yellow, keep wing interiors almost white and add at most a couple of tiny @204 White points to red eyes or silver drills after every coloured layer is finished.",
+          "pencils": [
+            "053",
+            "204"
+          ]
+        }
+      ]
+    }
+  ],
+  "details": [
+    {
+      "feature": "Two large red eyes",
+      "instructions": "Use @050 Salmon Pink upper-left, @019 Scarlet as main eye and @011 Carmine Red under the eyebrow, preserving a paper-white catchlight.",
+      "pencils": [
+        "050",
+        "019",
+        "011"
+      ]
+    },
+    {
+      "feature": "Striped abdomen",
+      "instructions": "Apply @045 Canary Yellow and @172 Light Ochre on light bands; separate alternating dark bands with @200 Dark Grey and @203 Black, confined to printed boundaries.",
+      "pencils": [
+        "045",
+        "172",
+        "200",
+        "203"
+      ]
+    },
+    {
+      "feature": "Pale arm drills and tail stinger",
+      "instructions": "Use @192 Light Grey, @179 Silver Grey and @187 Slate Grey towards the wide drill bases, keeping pointed tips white and shading deepest joints @193.",
+      "pencils": [
+        "192",
+        "179",
+        "187",
+        "193"
+      ]
+    },
+    {
+      "feature": "Thin dark purple legs",
+      "instructions": "Fill with @074 Purplish Blue and shade inside bends with @185 Dark Grey Violet; reserve @193 Lead Grey for the smallest hinge creases.",
+      "pencils": [
+        "074",
+        "185",
+        "193"
+      ]
+    },
+    {
+      "feature": "Translucent wings",
+      "instructions": "Leave most panels white with @192 Light Grey and occasional @081 Light Blue and @063 Light Cyan Blue near the root, never solid black outer rims.",
+      "pencils": [
+        "192",
+        "081",
+        "063"
+      ]
+    }
+  ],
+  "finishing": {
+    "shadows": [
+      "Concentrate @172 Light Ochre and a little @043 Bright Orange Yellow on the lower sides of golden segments, not over the full head.",
+      "Use @203 Black only on designated abdomen bands, with @200 Dark Grey as a transitional edge if a narrow space permits.",
+      "Place @187 Slate Grey at broad drill bases, @185 Dark Grey Violet in tight leg bends and @192 or @188 at shadowed wing roots."
+    ],
+    "blending": "For yellow body use @053 Pale Yellow or @045 Canary Yellow; for silver drills blend with @192 Light Grey; for red eyes use @050 Salmon Pink; for translucent wings soften with @188 Mist Grey, leaving broad white paper intact.",
+    "white": "Use @204 White at the very end for a small drill-edge glint or eye catchlight. Do not burnish the transparent wings or golden segments white early, because it fills the paper tooth and dulls later layers."
+  },
+  "colouringOrder": [
+    "Identify Beedrill's head, two drills, wings and tapered striped abdomen",
+    "Pale yellow head and thorax",
+    "Alternating yellow and black belly stripes",
+    "Large glossy red eyes",
+    "Dark violet antennae and jointed legs",
+    "Light grey-white arm drills and tail stinger",
+    "Faint translucent wing shading",
+    "Final segment shadows, point highlights and blending"
+  ],
+  "completedArtwork": []
+}
