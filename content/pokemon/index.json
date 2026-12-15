@@ -230,6 +230,24 @@
       ]
     },
     {
+      "number": 14,
+      "name": "Kakuna",
+      "slug": "kakuna",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "family": "weedle",
+      "file": "0014-kakuna.json",
+      "previewPencils": [
+        "053",
+        "039",
+        "172",
+        "183",
+        "037"
+      ]
+    },
+    {
       "number": 25,
       "name": "Pikachu",
       "slug": "pikachu",
