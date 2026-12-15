@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "number": 10,
+  "name": "Caterpie",
+  "slug": "caterpie",
+  "types": [
+    "Bug"
+  ],
+  "family": "caterpie",
+  "intro": "On the user's double-page bug-family scene, the small worm-shaped Caterpie has an oversized rounded head, forked antenna and distinct little body segments. Make it fresh leafy green, with a cream-yellow underside and circular yellow side rings; the forehead antenna is red-orange, not green. Its black eye should retain a paper-white highlight. Distinguish this green creature clearly from Weedle's tan-brown body and pink nose. Do not colour surrounding foliage unless requested.",
+  "artwork": {
+    "url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/010.png",
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/caterpie",
+    "attribution": "Official Pokémon artwork. © Nintendo / Creatures Inc. / GAME FREAK inc. Source: Pokémon.com.",
+    "fallback": "/artwork/caterpie.png"
+  },
+  "colourGroups": [
+    {
+      "label": "Green head, back and curled body",
+      "pencils": [
+        "103",
+        "130",
+        "102",
+        "134",
+        "119",
+        "135"
+      ]
+    },
+    {
+      "label": "Cream underside, side rings and little feet",
+      "pencils": [
+        "053",
+        "048",
+        "045",
+        "172"
+      ]
+    },
+    {
+      "label": "Red forked antenna",
+      "pencils": [
+        "032",
+        "019",
+        "011"
+      ]
+    },
+    {
+      "label": "Large black eye and highlights",
+      "pencils": [
+        "203",
+        "192",
+        "204"
+      ]
+    }
+  ],
+  "technique": "Use the official Caterpie colours but follow the enclosed shapes of the small Caterpie drawings rather than adding imaginary markings. Upper-left light, 1–2/5 pressure for bases, 2–3/5 for rounded body shadows, tiny firm accents only at creases. Make separate rounded green segments visible; preserve light-yellow rings and black eye highlight. Digital pencil swatches approximate actual pigment; test a pale-to-dark green sequence on scrap before colouring small details.",
+  "sections": [
+    {
+      "title": "Leaf-green oversized head and rounded muzzle",
+      "steps": [
+        {
+          "text": "Cover the forehead, cheeks, rounded muzzle and back of the head with very light @103 Coconut Green, keeping a tiny paper highlight over the upper-left curve and avoiding the red antenna, yellow eye ring and black eye.",
+          "pencils": [
+            "103"
+          ]
+        },
+        {
+          "text": "Build @130 Light Green over the main face and @102 Spring Green under the nose and along the lower and right cheek. Feather the second layer into the pale crown instead of drawing a dark outline around the entire head.",
+          "pencils": [
+            "130",
+            "102"
+          ]
+        },
+        {
+          "text": "Place a slim @119 Grass Green shadow behind the protruding mouth area and at the neck connection, with a tiny @135 Forest Green touch inside the deepest crease. Reblend with @130 so the little head looks round, not striped.",
+          "pencils": [
+            "119",
+            "135",
+            "130"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Green segmented back and curved tail",
+      "steps": [
+        {
+          "text": "Locate the little individually outlined upper body sections. Base each green back segment with @130 Light Green, leaving the highest-facing centre lighter and keeping its cream underside band clean.",
+          "pencils": [
+            "130"
+          ]
+        },
+        {
+          "text": "Use @102 Spring Green across the middle and @134 Fresh Green on the right or lower edge of each body segment. Curve your strokes around each small ring to show a flexible, curled caterpillar rather than a solid uniform tube.",
+          "pencils": [
+            "102",
+            "134"
+          ]
+        },
+        {
+          "text": "Apply @119 Grass Green in the tiny valleys between segments and @135 Forest Green where the tail curls behind the body. Blend each segment with @130, reserving the yellow round side-ring markings where they appear in the drawing.",
+          "pencils": [
+            "119",
+            "135",
+            "130"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pale yellow underside, spots and small feet",
+      "steps": [
+        {
+          "text": "Lay @053 Pale Yellow with a very light touch across the soft lower belly bands and any little ball-shaped feet; leave bright paper at their upper edges. Do not carry cream across the distinct green back segments.",
+          "pencils": [
+            "053"
+          ]
+        },
+        {
+          "text": "Build @048 Shallow Yellow in the middle of the underside bands. Apply @045 Canary Yellow in the thin circular markings on green side segments if they are drawn; keep each ring's pale centre or opening distinct.",
+          "pencils": [
+            "048",
+            "045"
+          ]
+        },
+        {
+          "text": "Add a tiny @172 Light Ochre shadow where belly bands meet and beneath the feet, then blend into @053. Caterpie's underside should look warm buttery cream, not deep gold or the brown used for Weedle.",
+          "pencils": [
+            "172",
+            "053"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Red Y-shaped antenna and black eye",
+      "steps": [
+        {
+          "text": "Colour both arms of the forked Y-shaped head antenna lightly with @032 Orange Red, following their long direction with your strokes; preserve a narrow bright upper edge for the smooth raised surface.",
+          "pencils": [
+            "032"
+          ]
+        },
+        {
+          "text": "Layer @019 Scarlet on the antenna's lower side and where it meets the forehead. Use a tiny @011 Carmine Red accent at the fork and base, fading back into @032 so the antenna remains clearly red-orange.",
+          "pencils": [
+            "019",
+            "011",
+            "032"
+          ]
+        },
+        {
+          "text": "Leave the outer eye ring yellow using @053 Pale Yellow, with optional @172 at its lower edge. Fill the eye centre @203 Black without covering its small catchlight; @192 Light Grey can gently shade the edge of the white reflection.",
+          "pencils": [
+            "053",
+            "172",
+            "203",
+            "192"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Final contact shadows and clean edges",
+      "steps": [
+        {
+          "text": "Check the boundary where green back meets yellow underside. If the colours merge, reinforce only the narrow underside of the green sections with @119 Grass Green, then restore nearby light with @130.",
+          "pencils": [
+            "119",
+            "130"
+          ]
+        },
+        {
+          "text": "Deepen @135 Forest Green in the curved body recesses and behind any overlapping feet, but avoid carrying it into the thin circular yellow markings. Keep the tiny face muzzle brighter than the underside of the head.",
+          "pencils": [
+            "135"
+          ]
+        },
+        {
+          "text": "Reserve eye sparkle as white paper. A tiny @204 White finishing touch may soften a high point, but do not burnish the whole head; @103 Coconut Green or @130 Light Green blends more cleanly without washing out the colour.",
+          "pencils": [
+            "204",
+            "103",
+            "130"
+          ]
+        }
+      ]
+    }
+  ],
+  "details": [
+    {
+      "feature": "Eye and pale ring",
+      "instructions": "Keep the outer circle @053 Pale Yellow with @172 under it; the inner eye is @203 Black with a bare-paper reflection.",
+      "pencils": [
+        "053",
+        "172",
+        "203"
+      ]
+    },
+    {
+      "feature": "Forked red antenna",
+      "instructions": "Use @032 Orange Red along the raised top, @019 Scarlet towards its lower edge and @011 Carmine Red only at its base.",
+      "pencils": [
+        "032",
+        "019",
+        "011"
+      ]
+    },
+    {
+      "feature": "Circular markings and underside",
+      "instructions": "The little side-ring outlines stay pale yellow @045, while the lower belly bands use softly blended @053 and @048.",
+      "pencils": [
+        "045",
+        "053",
+        "048"
+      ]
+    },
+    {
+      "feature": "Little feet and curled tail",
+      "instructions": "Feet stay light @053 with @172 only at their roots; deepen tail curls with @119 and @135 where the sections fold.",
+      "pencils": [
+        "053",
+        "172",
+        "119",
+        "135"
+      ]
+    }
+  ],
+  "finishing": {
+    "shadows": [
+      "Darken @119 just where the rounded head joins the first green segment.",
+      "Use @135 in narrow segment creases, especially the innermost curl of the tail.",
+      "Add @172 below overlapping pale belly bands and under the tiny ball-shaped feet."
+    ],
+    "blending": "Use @130 and @103 to smooth green areas, @053 to smooth yellow bands and @032 to keep the antenna orange-red; build colour slowly because the Caterpie drawings are small.",
+    "white": "Use @204 White only at the very end, gently and sparingly: it can mute saturated pigments and firm burnishing fills the tooth of the paper. Keep tiny catchlights as uncoloured paper and use the palest *coloured* pencil for most blending instead of pressing white over finished pigment."
+  },
+  "colouringOrder": [
+    "Identify Caterpie and keep the surrounding leaves blank",
+    "Pale green head base",
+    "Green back and curled tail segments",
+    "Cream underside, yellow side rings and small feet",
+    "Red Y-shaped antenna",
+    "Eye ring, black pupil and untouched reflection",
+    "Fine shadows and gentle pale-colour blending"
+  ],
+  "completedArtwork": []
+}

@@ -160,6 +160,23 @@
       ]
     },
     {
+      "number": 10,
+      "name": "Caterpie",
+      "slug": "caterpie",
+      "types": [
+        "Bug"
+      ],
+      "family": "caterpie",
+      "file": "0010-caterpie.json",
+      "previewPencils": [
+        "130",
+        "102",
+        "019",
+        "048",
+        "203"
+      ]
+    },
+    {
       "number": 25,
       "name": "Pikachu",
       "slug": "pikachu",
